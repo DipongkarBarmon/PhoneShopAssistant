@@ -1,0 +1,23 @@
+RETURN A
+You can return a phone within 7 days if it is defective.
+
+RETURN B
+A defective phone can be returned within 7 days after delivery.
+
+RETURN C
+If the phone is damaged, return it within one week of delivery.
+
+REFUNDS
+Refunds are paid back within 5 to 7 working days to the original payment method.
+
+WARRANTY
+Samsung and Xiaomi phones have a 12 month official warranty for manufacturing defects.
+
+PAYMENT
+We accept bKash, Nagad, cards, and cash on delivery in Dhaka only.
+
+CANCELLATION
+You can cancel for free before shipping. After shipping a 100 Taka fee applies.
+
+SUPPORT
+Our support team is available from 10 AM to 8 PM, Saturday to Thursday.

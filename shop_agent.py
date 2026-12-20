@@ -2,6 +2,8 @@ import os
 
 import streamlit as st
 
+MAX_QUESTIONS = 20      # ✅ NEW: per visitor session
+
 # set_page_config must be the FIRST Streamlit command
 st.set_page_config(page_title="Phone Shop Assistant", page_icon="📱", layout="wide")
 
@@ -80,6 +82,10 @@ st.title("📱 Phone Shop Assistant")
 st.caption("Ask about phone prices, stock, delivery, or shop policies. "
            "The AI will answer using the shop's tools and policy document.")
 
+
+
+if "count" not in st.session_state:
+    st.session_state.count = 0
 if "history" not in st.session_state:
     st.session_state.history = []
 
@@ -112,5 +118,8 @@ if question:
 if question:
     if len(question) > MAX_CHARS:
         st.error(f"❌ Your question is too long. Please limit it to {MAX_CHARS} characters.")
+    elif st.session_state.count >= MAX_QUESTIONS:                      # ✅ NEW
+        st.warning("You have reached the question limit for this demo. Thank you!")
     else:
+        st.session_state.count += 1                                    # ✅ NEW
         handle_question(question, dev_mode)
